@@ -123,3 +123,11 @@
     background:#20c15a;
     box-shadow:0 0 8px rgba(32,193,90,.6);
 }
+
+/* Fix header position after removing the contact strip */
+.site-header {
+    position: fixed !important;
+    top: 0 !important;
+    margin-top: 0 !important;
+    transform: none !important;
+}
